@@ -1,0 +1,10 @@
+name: ara4895
+version: 0.1.0
+authors:
+  - allyxzs
+description: "Period Costume Planner — Local period costume planner with goals, tasks, deadlines and on-device reminders (ARA 4895, Crystal, local-first, EN/PT/ES)"
+license: MIT
+crystal: ">= 1.10.0"
+targets:
+  ara4895:
+    main: src/main.cr
